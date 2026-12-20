@@ -206,6 +206,10 @@ Many modern CISOs are now expected to do **both**. Pre-CISO step is often:
 6. Regulatory + government engagement
 7. Setting the org's **security risk appetite**
 
+#### Going further: the technical CISO path
+
+Heading toward a director or CISO role, or already there and need real AI security depth? [technical-ciso-roadmap](https://github.com/jassics/technical-ciso-roadmap) has runnable evening labs (start with threat modeling an LLM app), decision playbooks for AI coding assistants and internal agents, and the Indian regulatory angle (DPDP, CERT-In) next to NIST AI RMF and ISO 42001.
+
 ## Career path visual
 
 ```text
